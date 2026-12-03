@@ -2633,7 +2633,7 @@ static int	fusefm_utimens (const char * a_pszPath, const struct timespec a_TimeS
   return ret;
   }
 
-static int	fusefm_chmod (const char * a_pszPath, mode_t a_Mode)
+static int	fusefm_chmod (const char * a_pszPath, mode_t a_fiMode)
 	{
   NSAutoreleasePool* pool = [[NSAutoreleasePool alloc] init];
   int ret = 0;  // Note: Return success by default.
@@ -2643,7 +2643,7 @@ static int	fusefm_chmod (const char * a_pszPath, mode_t a_Mode)
     NSMutableDictionary* attribs = [NSMutableDictionary dictionary];
     GMUserFileSystem* fs = [GMUserFileSystem currentFS];
 
-    [attribs setObject: [NSNumber numberWithLong: (long) a_Mode] forKey: NSFilePosixPermissions];
+    [attribs setObject: [NSNumber numberWithLong: (long) a_fiMode] forKey: NSFilePosixPermissions];
     if ([fs setAttributes:attribs
              ofItemAtPath:[NSString stringWithUTF8String:a_pszPath]
                  userData:nil

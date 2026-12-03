@@ -323,7 +323,7 @@
 		8717F5752FB3F48800143018 /* HelloController.m.o */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.objfile"; path = HelloController.m.o; sourceTree = "<group>"; };
 		8717F5762FB3F48800143018 /* main.m.o */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.objfile"; path = main.m.o; sourceTree = "<group>"; };
 		8717F5772FB3F48800143018 /* HelloFuseFileSystem.m.o */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.objfile"; path = HelloFuseFileSystem.m.o; sourceTree = "<group>"; };
-		8717F5782FB3F48800143018 /* HelloFS */ = {isa = PBXFileReference; lastKnownFileType = file; path = HelloFS; sourceTree = "<group>"; };
+		8717F5782FB3F48800143018 /* HelloFS */ = {isa = PBXFileReference; lastKnownFileType = text; path = HelloFS; sourceTree = "<group>"; };
 		8717F57A2FB3F48800143018 /* English */ = {isa = PBXFileReference; lastKnownFileType = wrapper.nib; name = English; path = English.lproj/MainMenu.nib; sourceTree = "<group>"; };
 		8717F57C2FB3F48800143018 /* English */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = English; path = English.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		8717F57E2FB3F48800143018 /* Fuse.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = Fuse.icns; sourceTree = "<group>"; };
@@ -344,7 +344,7 @@
 		8717F5952FB3F48800143018 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		8717F5962FB3F48800143018 /* HelloController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = HelloController.h; sourceTree = "<group>"; };
 		8717F5982FB3F48800143018 /* GNUmakefile */ = {isa = PBXFileReference; lastKnownFileType = text; path = GNUmakefile; sourceTree = "<group>"; };
-		8717F59A2FB3F48800143018 /* LoopbackFS */ = {isa = PBXFileReference; lastKnownFileType = file; path = LoopbackFS; sourceTree = "<group>"; };
+		8717F59A2FB3F48800143018 /* LoopbackFS */ = {isa = PBXFileReference; lastKnownFileType = text; path = LoopbackFS; sourceTree = "<group>"; };
 		8717F59C2FB3F48800143018 /* NSError+POSIX.m.d */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.dtrace; path = "NSError+POSIX.m.d"; sourceTree = "<group>"; };
 		8717F59D2FB3F48800143018 /* NSError+POSIX.m.o */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.objfile"; path = "NSError+POSIX.m.o"; sourceTree = "<group>"; };
 		8717F59F2FB3F48800143018 /* LoopbackFS.m.o */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.objfile"; path = LoopbackFS.m.o; sourceTree = "<group>"; };
